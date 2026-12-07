@@ -47,7 +47,6 @@ hide-hypetrain-off "Disabled*" <<<EOT  EOT;
 hide-hypetrain-on  "Enabled"    <<<EOT
 div:has(> button[aria-label*="Hype Train"]),
 div[class*="hypeTrainBanner"],
-/* Shared Hype Train: region with aria-label, inside the sticky highlight wrapper */
 .sticky-community-highlight:has([role="region"][aria-label*="Hype Train"]),
 [role="region"][aria-label*="Hype Train"] {
 display: none !important;

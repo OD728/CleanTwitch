@@ -1,6 +1,6 @@
 /* ==UserStyle==
  @name         Twitch Clutter Removal
- @version      3.29
+ @version      3.30
  @namespace    https://github.com/OD728/CleanTwitch
  @description  A simple CSS stylesheet that removes distracting UI elements from Twitch.tv for a cleaner, more focused viewing experience. Works best with FFZ
  @author       OD728
@@ -46,7 +46,9 @@ display: none !important;
 hide-hypetrain-off "Disabled*" <<<EOT  EOT;
 hide-hypetrain-on  "Enabled"    <<<EOT
 div:has(> button[aria-label*="Hype Train"]),
-div[class*="hypeTrainBanner"] {
+div[class*="hypeTrainBanner"],
+.sticky-community-highlight:has([role="region"][aria-label*="Hype Train"]),
+[role="region"][aria-label*="Hype Train"] {
 display: none !important;
 } EOT;
 }
@@ -121,7 +123,6 @@ display: none !important;
     .user-card__buttons-container button[data-a-target="usercard-whisper-button"] {
         display: none !important;
     }
-
     /* Hide "Recent Recaps" carousel on category pages */
     div:has(> .preview-card-carousel img[src*="twitch-vap-video-assets"]) {
         display: none !important;
@@ -151,20 +152,13 @@ display: none !important;
     }
 
     /* Hide Promotional Banners (TwitchCon, Gift Sub Discounts, SUBtember) */
-    #twilight-sticky-footer-root,
+    footer#twilight-sticky-footer-root,
     .Layout-sc-1xcs6mc-0.hsicxk.tc-upsell,
     .tc-upsell__title,
     .tc-upsell__button,
     div[aria-label="Gift sub discount promotion"],
     div:has(> .subtember-gradient),
     .subtember-gradient {
-        display: none !important;
-    }
-
-    /* Hide event bottom banners (GTA VI launch, etc.) wherever Twitch mounts them */
-    div[class*="banner--"]:has(> img[src*="bottom-banner"]),
-    div:has(> img[src*="twilight-static-assets/gta6"]),
-    a[href="/directory/category/grand-theft-auto-vi"][class*="button--"] {
         display: none !important;
     }
 
@@ -183,13 +177,14 @@ display: none !important;
     div:has(> button[aria-label="BONUS SUBS"]) {
         display: none !important;
     }
-
-     /* Hide "Just For You: X% Off a Sub" promo banner below the stream. */
+    
+    /* Hide "Just For You: X% Off a Sub" promo banner below the stream. */
     div:has(> div > .tw-root--theme-light > div[style*="Channel_Promo_Banner"]),
     .tw-root--theme-light:has(> div[style*="Channel_Promo_Banner"]),
     div[style*="Channel_Promo_Banner"] {
         display: none !important;
     }
+    
 
     /* ========================================== */
     /* 3. STREAM INFO & ABOUT SECTION            */
@@ -216,8 +211,8 @@ display: none !important;
     article:has(a[href*="/recaps/"]) {
         display: none !important;
     }
-
-     /* Hide Sub Goal Tracker (Streamer Goal Bar) */
+    
+    /* Hide Sub Goal Tracker (Streamer Goal Bar) */
     .Layout-sc-1xcs6mc-0.TXeai,
     .Layout-sc-1xcs6mc-0.jCVAfZ,
     .root--M2pHY {

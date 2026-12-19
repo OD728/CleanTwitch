@@ -1,6 +1,6 @@
 /* ==UserStyle==
  @name         Twitch Clutter Removal
- @version      3.31
+ @version      3.32
  @namespace    https://github.com/OD728/CleanTwitch
  @description  A simple CSS stylesheet that removes distracting UI elements from Twitch.tv for a cleaner, more focused viewing experience. Works best with FFZ
  @author       OD728
@@ -151,7 +151,7 @@ display: none !important;
         display: none !important;
     }
 
-    /* Hide Promotional Banners (TwitchCon, Gift Sub Discounts, SUBtember, Legendary Emotes) */
+    /* Hide Promotional Banners (TwitchCon, Gift Sub Discounts, SUBtember, Legendary Emotes, Bonus Round) */
     footer#twilight-sticky-footer-root,
     .Layout-sc-1xcs6mc-0.hsicxk.tc-upsell,
     .tc-upsell__title,
@@ -162,7 +162,10 @@ display: none !important;
     div:has(> img[src*="legendary-emotes"]),
     div:has(> div > img[src*="legendary-emotes"]),
     div:has(> div > a[href*="LegendaryEmotes"]),
-    div[style*="background-color: rgba(86, 189, 230, 0.3)"] {
+    div[style*="background-color: rgba(86, 189, 230, 0.3)"],
+    [class*="bonusRoundCallout"],
+    div:has(> div > [class*="bonusRoundCallout"]),
+    div:has(> div > div > [class*="bonusRoundCallout"]) {
         display: none !important;
     }
 

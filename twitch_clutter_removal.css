@@ -1,6 +1,6 @@
 /* ==UserStyle==
  @name         Twitch Clutter Removal
- @version      3.33
+ @version      3.34
  @namespace    https://github.com/OD728/CleanTwitch
  @description  A simple CSS stylesheet that removes distracting UI elements from Twitch.tv for a cleaner, more focused viewing experience. Works best with FFZ
  @author       OD728
@@ -169,7 +169,9 @@ display: none !important;
     div:has(> div > div > [class*="bonusRoundCallout"]),
     .tw-root--theme-dark:has(> div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]),
     div:has(> div > .tw-root--theme-dark > div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]),
-    div:has(> div > div > .tw-root--theme-dark > div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]) {
+    div:has(> div > div > .tw-root--theme-dark > div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]),
+    div[style*="linear-gradient"]:has(button[aria-label="Expand Gift Sub Level"]),
+    div[style*="linear-gradient"]:has(img[src*="bonus-round"]) {
         display: none !important;
     }
 

@@ -82,7 +82,7 @@ display: none !important;
     .CoreText-sc-1txzju1-0.ScTitleText-sc-d9mj2s-0.hqxAFh.GsAAv.tw-title {
         display: none !important;
     }
-    
+
     /* Hide All Twitch Stories (Expanded, Collapsed, Sidebar Avatars, and Wrappers) */
     .storiesLeftNavSection--TTJzc,
     .storiesLeftNavSectionCollapsedButton--TTJzc,
@@ -123,6 +123,7 @@ display: none !important;
     .user-card__buttons-container button[data-a-target="usercard-whisper-button"] {
         display: none !important;
     }
+
     /* Nudge the collapsed sidebar heading icons (Followed / Live Channels) 4px to the right */
     .followed-side-nav-header[data-a-target="side-nav-header-collapsed"],
     .side-nav-header[data-a-target="side-nav-header-collapsed"] {
@@ -167,9 +168,6 @@ display: none !important;
     div:has(> :is(.subtember-gradient, img[src*="legendary-emotes"], [class*="bonusRoundCallout"])),
     div:has(> div > :is(a[href*="LegendaryEmotes"], img[src*="legendary-emotes"], [class*="bonusRoundCallout"])),
     div:has(> div > div > [class*="bonusRoundCallout"]),
-    .tw-root--theme-dark:has(> div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]),
-    div:has(> div > .tw-root--theme-dark > div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]),
-    div:has(> div > div > .tw-root--theme-dark > div > .tw-transition-group > .tw-transition > button img[src*="bonus-round"]),
     div[style*="linear-gradient"]:has(button[aria-label="Expand Gift Sub Level"]),
     div[style*="linear-gradient"]:has(img[src*="bonus-round"]) {
         display: none !important;
@@ -185,19 +183,19 @@ display: none !important;
         display: none !important;
     }
 
-     /* Hide Sponsored Promo Banners Above Chat (Bonus Subs, Channel Skins) */
+    /* Hide Sponsored Promo Banners Above Chat (Bonus Subs, Channel Skins) */
     div[data-test-selector="channel-skins-shared-above-chat-v3"],
     div:has(> button[aria-label="BONUS SUBS"]) {
         display: none !important;
     }
-    
+
     /* Hide "Just For You: X% Off a Sub" promo banner below the stream. */
     div:has(> div > .tw-root--theme-light > div[style*="Channel_Promo_Banner"]),
     .tw-root--theme-light:has(> div[style*="Channel_Promo_Banner"]),
     div[style*="Channel_Promo_Banner"] {
         display: none !important;
     }
-    
+
 
     /* ========================================== */
     /* 3. STREAM INFO & ABOUT SECTION            */
@@ -224,7 +222,7 @@ display: none !important;
     article:has(a[href*="/recaps/"]) {
         display: none !important;
     }
-    
+
     /* Hide Sub Goal Tracker (Streamer Goal Bar) */
     .Layout-sc-1xcs6mc-0.TXeai,
     .Layout-sc-1xcs6mc-0.jCVAfZ,

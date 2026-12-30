@@ -13,18 +13,27 @@
 
 ## Installation
 
+Pick one. Both hide the same things, so don't run them together.
+
+### Option 1: CSS with Stylus
+
 1. Install a CSS manager extension such as [Stylus](https://github.com/openstyles/stylus).
 2. Copy the content of `twitch_clutter_removal.css` or use [Usersyles](https://userstyles.world/style/22655)
 3. Create a new style in Stylus, paste the code, and set the domain to `twitch.tv`.
 
-## Browser Extension
+### Option 2: Browser extension
 
-The `extension/` folder is the same CSS as an extension for Chrome (120+) and Firefox (142+), so Stylus isn't needed. The toggle options are in its toolbar popup. It collects no data. Use either the extension or the Stylus style, not both.
+For Chrome 120+ and Firefox 142+, no Stylus needed. The toggle options are in its toolbar popup. It collects no data.
 
-* **Chrome**: Open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick the `extension/` folder.
-* **Firefox**: Open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on" and pick `extension/manifest.json`. It is removed when Firefox restarts; a permanent install needs a version signed by Mozilla.
+1. Download the zip from the [latest release](https://github.com/OD728/CleanTwitch/releases/latest) and unzip it into a folder you'll keep.
+2. **Chrome**: Open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick the folder.
+3. **Firefox**: Open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on" and pick `manifest.json` in the folder.
 
-After changing `twitch_clutter_removal.css`, run `python3 tools/build_extension.py` to update the extension and create the zip in `dist/`.
+**Firefox removes the extension when it restarts**, because it isn't signed by Mozilla yet. For a permanent setup in Firefox, use the CSS.
+
+The extension doesn't update itself: download the new release and replace the files.
+
+<sub>For development: after changing `twitch_clutter_removal.css`, run `python3 tools/build_extension.py` to update `extension/` and create the zip in `dist/`.</sub>
 
 ## Recommended Configuration
 
@@ -38,6 +47,9 @@ For proper metadata styling, the following FrankerFaceZ settings are required un
 * **[Twitch Title Shortener](https://github.com/OD728/STwitchT)**: A userscript to keep long stream titles concise.
 
 ## Recent Updates
+
+### Extension 3.34.1
+* **New**: CleanTwitch as a Chrome and Firefox extension, as an alternative to the CSS.
 
 ### Version 3.34
 * **Promos**: Hides the blue "Bonus Round / Gift Sub Level" banner over chat; drops the old Bonus Round selectors it replaces.

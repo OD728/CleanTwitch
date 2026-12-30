@@ -2,7 +2,7 @@
 """Rebuild the browser extension from twitch_clutter_removal.css.
 
 Run after every CSS change:  python3 tools/build_extension.py
-Writes the CSS, toggle list and version into extension/ and a zip into dist/.
+Writes the CSS, toggle list and version into extension/ and packs cleantwitch-extension.zip.
 """
 import json
 import re
@@ -55,8 +55,7 @@ manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 manifest["version"] = version
 manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8", newline="\n")
 
-out = ROOT / "dist" / f"cleantwitch-{version}.zip"
-out.parent.mkdir(exist_ok=True)
+out = ROOT / "cleantwitch-extension.zip"
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     for f in sorted(EXT.rglob("*")):
         if f.is_file():

@@ -25,15 +25,15 @@ Pick one. Both hide the same things, so don't run them together.
 
 For Chrome 120+ and Firefox 142+, no Stylus needed. The toggle options are in its toolbar popup. It collects no data.
 
-1. Download the zip from the [latest release](https://github.com/OD728/CleanTwitch/releases/latest) and unzip it into a folder you'll keep.
+1. Download [cleantwitch-extension.zip](https://github.com/OD728/CleanTwitch/raw/main/cleantwitch-extension.zip) and unzip it into a folder you'll keep.
 2. **Chrome**: Open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick the folder.
 3. **Firefox**: Open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on" and pick `manifest.json` in the folder.
 
 **Firefox removes the extension when it restarts**, because it isn't signed by Mozilla yet. For a permanent setup in Firefox, use the CSS.
 
-The extension doesn't update itself: download the new release and replace the files.
+The extension doesn't update itself: download the zip again and replace the files.
 
-<sub>For development: after changing `twitch_clutter_removal.css`, run `python3 tools/build_extension.py` to update `extension/` and create the zip in `dist/`.</sub>
+<sub>For development: after changing `twitch_clutter_removal.css`, run `python3 tools/build_extension.py` to update `extension/` and the zip.</sub>
 
 ## Recommended Configuration
 

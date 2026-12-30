@@ -48,6 +48,9 @@ For proper metadata styling, the following FrankerFaceZ settings are required un
 
 ## Recent Updates
 
+### Extension 3.34.2
+* **Uptime**: Twitch's native uptime no longer shows up next to the FFZ one.
+
 ### Extension 3.34.1
 * **New**: CleanTwitch as a Chrome and Firefox extension, as an alternative to the CSS.
 

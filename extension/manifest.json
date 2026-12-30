@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "CleanTwitch",
-  "version": "3.34.1",
+  "version": "3.34.2",
   "description": "Hides promos, stories, leaderboards and other clutter on Twitch. Works best with FrankerFaceZ.",
   "homepage_url": "https://github.com/OD728/CleanTwitch",
   "icons": {
@@ -25,10 +25,8 @@
         "*://twitch.tv/*",
         "*://*.twitch.tv/*"
       ],
-      "css": [
-        "clean.css"
-      ],
       "js": [
+        "clean.js",
         "content.js"
       ],
       "run_at": "document_start",

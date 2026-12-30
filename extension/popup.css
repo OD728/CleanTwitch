@@ -1,0 +1,44 @@
+:root { color-scheme: dark; }
+body {
+  width: 340px;
+  margin: 0;
+  padding: 14px 16px;
+  box-sizing: border-box;
+  background: #18181b;
+  color: #efeff1;
+  font: 14px/1.4 system-ui, sans-serif;
+}
+h1 { margin: 0; font-size: 16px; }
+p { margin: 2px 0 10px; color: #adadb8; font-size: 12px; }
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  cursor: pointer;
+}
+label + label { border-top: 1px solid #2f2f35; }
+input {
+  appearance: none;
+  flex: none;
+  width: 34px;
+  height: 20px;
+  margin: 0;
+  border-radius: 10px;
+  background: #53535f;
+  cursor: pointer;
+}
+input::before {
+  content: "";
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin: 3px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform .15s;
+}
+input:checked { background: #9147ff; }
+input:checked::before { transform: translateX(14px); }
+input:focus-visible { outline: 2px solid #bf94ff; outline-offset: 2px; }

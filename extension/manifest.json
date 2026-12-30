@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "CleanTwitch",
+  "version": "3.34",
+  "description": "Hides promos, stories, leaderboards and other clutter on Twitch. Works best with FrankerFaceZ.",
+  "homepage_url": "https://github.com/OD728/CleanTwitch",
+  "icons": {
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "CleanTwitch",
+    "default_icon": {
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://twitch.tv/*",
+        "*://*.twitch.tv/*"
+      ],
+      "css": [
+        "clean.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "minimum_chrome_version": "120",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "@cleantwitch.od728",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

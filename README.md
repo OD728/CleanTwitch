@@ -17,6 +17,15 @@
 2. Copy the content of `twitch_clutter_removal.css` or use [Usersyles](https://userstyles.world/style/22655)
 3. Create a new style in Stylus, paste the code, and set the domain to `twitch.tv`.
 
+## Browser Extension
+
+The `extension/` folder is the same CSS as an extension for Chrome (120+) and Firefox (142+), so Stylus isn't needed. The toggle options are in its toolbar popup. It collects no data. Use either the extension or the Stylus style, not both.
+
+* **Chrome**: Open `chrome://extensions`, turn on Developer mode, click "Load unpacked" and pick the `extension/` folder.
+* **Firefox**: Open `about:debugging#/runtime/this-firefox`, click "Load Temporary Add-on" and pick `extension/manifest.json`. It is removed when Firefox restarts; a permanent install needs a version signed by Mozilla.
+
+After changing `twitch_clutter_removal.css`, run `python3 tools/build_extension.py` to update the extension and create the zip in `dist/`.
+
 ## Recommended Configuration
 
 For proper metadata styling, the following FrankerFaceZ settings are required under Channel > Metadata:

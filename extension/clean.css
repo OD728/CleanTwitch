@@ -1,0 +1,288 @@
+/* Generated from twitch_clutter_removal.css by tools/build_extension.py. Do not edit. */
+
+/* ========================================== */
+/* 1. GLOBAL LAYOUT AND NAVIGATION           */
+/* ========================================== */
+
+/* Hide the three dots (more options) menu button */
+button[data-a-target="ellipsis-button"] {
+    display: none !important;
+}
+
+/* Hide main title strictly on the Following directory page */
+body:has(a[href="/directory/following"][aria-current="page"]) main h1.tw-title,
+body:has(a[href="/directory/following"].active) main h1.tw-title,
+.CoreText-sc-1txzju1-0.ScTitleText-sc-d9mj2s-0.hqxAFh.GsAAv.tw-title {
+    display: none !important;
+}
+
+/* Hide All Twitch Stories (Expanded, Collapsed, Sidebar Avatars, and Wrappers) */
+.storiesLeftNavSection--TTJzc,
+.storiesLeftNavSectionCollapsedButton--TTJzc,
+.Layout-sc-1xcs6mc-0.dQMmwU:has(.storiesLeftNavSection--TTJzc),
+.Layout-sc-1xcs6mc-0.dQMmwU:has(.storiesLeftNavSectionCollapsedButton--TTJzc),
+.Layout-sc-1xcs6mc-0:has(> .sr-only.fJYwSz),
+.avatarHaloContainer--dFgwe,
+.avatar--dFgwe:has(button[aria-label*="stories"]) {
+    display: none !important;
+}
+
+/* Hide Stories Border */
+.halo--FRPlG {
+    background: transparent !important;
+}
+
+/* Remove borders, shadows, and outlines from controls */
+div[data-a-target="tray-search-input"],
+div[data-a-target="tray-search-input"] input,
+.ScInputContainer-sc-vu7u7d-3,
+.ScInputContainer-sc-vu7u7d-3 *,
+#dropdown-search-input,
+.tw-select-button,
+#browse-sort-drop-down,
+.ScCustomSelectButton-sc-1ubzx31-1 {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Hide search icons */
+.tw-combo-input__button-icon--large,
+.tw-input__icon {
+    display: none !important;
+}
+
+/* User card whisper button */
+.user-card__buttons-container button[data-a-target="usercard-whisper-button"] {
+    display: none !important;
+}
+
+/* Nudge the collapsed sidebar heading icons (Followed / Live Channels) 4px to the right */
+.followed-side-nav-header[data-a-target="side-nav-header-collapsed"],
+.side-nav-header[data-a-target="side-nav-header-collapsed"] {
+    transform: translateX(4px) !important;
+}
+
+/* Hide "Recent Recaps" carousel on category pages */
+div:has(> .preview-card-carousel img[src*="twitch-vap-video-assets"]) {
+    display: none !important;
+}
+
+/* ========================================== */
+/* 2. MONETIZATION & PROMOTIONAL ELEMENTS    */
+/* ========================================== */
+
+/* Top navigation monetization buttons */
+button[data-a-target="top-nav-get-bits-button"],
+button[aria-label="Cheer"],
+button[data-a-target="share-button"] {
+    display: none !important;
+}
+
+/* Hide 'Ad-Free' / Gift Turbo Promotion Button */
+div.InjectLayout-sc-1i43xsx-0:has(> button svg path[d*="M19 5H2v14h17v-3h3V8h-3V5Zm-6 3-5.35"]),
+div.InjectLayout-sc-1i43xsx-0:has(> button svg path[d*="M2 19V5h17v3h3v8h-3v3H2Z"]) {
+    display: none !important;
+}
+
+/* New item indicators (notification badges) */
+.tw-new-item-indicator__container,
+div[class*="ScNewItemIndicator"] {
+    display: none !important;
+}
+
+/* Hide Promotional Banners (TwitchCon, Gift Sub Discounts, SUBtember, Legendary Emotes, Bonus Round) */
+footer#twilight-sticky-footer-root,
+.tc-upsell,
+div[aria-label="Gift sub discount promotion"],
+.subtember-gradient,
+[class*="bonusRoundCallout"],
+div[style*="background-color: rgba(86, 189, 230, 0.3)"],
+div:has(> :is(.subtember-gradient, img[src*="legendary-emotes"], [class*="bonusRoundCallout"])),
+div:has(> div > :is(a[href*="LegendaryEmotes"], img[src*="legendary-emotes"], [class*="bonusRoundCallout"])),
+div:has(> div > div > [class*="bonusRoundCallout"]),
+div[style*="linear-gradient"]:has(button[aria-label="Expand Gift Sub Level"]),
+div[style*="linear-gradient"]:has(img[src*="bonus-round"]) {
+    display: none !important;
+}
+
+/* Permanently hide all Top Leaderboard bars (Cheer, Gifters, etc.) and their nav arrows */
+div:has(> div > div > button[aria-label="Previous leaderboard set"]),
+div:has(> div > div > button[aria-label="Next leaderboard set"]),
+div:has(> .channelLeaderboardHeaderRotating__users--eqqYb),
+div:has(> div > .channelLeaderboardHeaderRotating__users--eqqYb),
+.tw-transition-group:has(button[aria-label*="Leaderboard"]),
+div:has(> button[aria-label*="Leaderboard"]) {
+    display: none !important;
+}
+
+/* Hide Sponsored Promo Banners Above Chat (Bonus Subs, Channel Skins) */
+div[data-test-selector="channel-skins-shared-above-chat-v3"],
+div:has(> button[aria-label="BONUS SUBS"]) {
+    display: none !important;
+}
+
+/* Hide "Just For You: X% Off a Sub" promo banner below the stream. */
+div:has(> div > .tw-root--theme-light > div[style*="Channel_Promo_Banner"]),
+.tw-root--theme-light:has(> div[style*="Channel_Promo_Banner"]),
+div[style*="Channel_Promo_Banner"] {
+    display: none !important;
+}
+
+
+/* ========================================== */
+/* 3. STREAM INFO & ABOUT SECTION            */
+/* ========================================== */
+
+/* Hide specific stream sections (Name, Checkmark etc.) */
+.Layout-sc-1xcs6mc-0.CNDKn,
+.Layout-sc-1xcs6mc-0.gOGOyJ,
+.Layout-sc-1xcs6mc-0.dzSuJq,
+h3.CoreText-sc-1txzju1-0.ScTitleText-sc-d9mj2s-0.tw-title {
+    display: none !important;
+}
+
+/* Make About section transparent and remove borders */
+.about-section__panel,
+.about-section__panel--content,
+div:has(> .about-section__panel) {
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Hide content recap articles */
+article:has(a[href*="/recaps/"]) {
+    display: none !important;
+}
+
+/* Hide Sub Goal Tracker (Streamer Goal Bar) */
+.Layout-sc-1xcs6mc-0.TXeai,
+.Layout-sc-1xcs6mc-0.jCVAfZ,
+.root--M2pHY {
+    display: none !important;
+}
+
+/* ========================================== */
+/* 4. VIEWER COUNT & METADATA (FFZ)          */
+/* ========================================== */
+
+/* Center-align metadata elements */
+.ffz--meta-tray,
+.ffz--native-viewers-container,
+.live-time,
+.video-player__container .kvrzxX,
+.channel-root__info .kvrzxX {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+.video-player__container .kvrzxX,
+.channel-root__info .kvrzxX {
+    width: 100% !important;
+}
+
+/* Hide metadata icons */
+.ScSvgWrapper-sc-wkgzod-0.koIGve.tw-svg,
+div[role="presentation"].cbxBks,
+.ffz-i-clock,
+.ffz-i-gauge {
+    display: none !important;
+}
+
+/* Normalize viewer count text styling */
+strong[data-a-target="animated-channel-viewers-count"],
+strong[data-a-target="animated-channel-viewers-count"] span,
+.live-time > span[aria-hidden="true"],
+p[data-a-target="animated-channel-viewers-count"],
+.ffz-stat-text {
+    font-size: var(--font-size-6) !important;
+    font-weight: var(--font-weight-normal) !important;
+    line-height: var(--line-height-body) !important;
+}
+
+/* Hide redundant viewer count labels */
+.video-player__container .kvrzxX > p.CoreText-sc-1txzju1-0,
+.channel-root__info .kvrzxX > p.CoreText-sc-1txzju1-0,
+.live-time > p.CoreText-sc-1txzju1-0 {
+    display: none !important;
+}
+
+/* ========================================== */
+/* 5. DIRECTORY & DISCOVERY                  */
+/* ========================================== */
+
+/* Hide directory sorting controls */
+label[for="browse-sort-drop-down"] {
+    display: none !important;
+}
+
+/* Hide recommended categories sidebar */
+div[aria-label="Recommended Categories"] {
+    display: none !important;
+}
+
+/* Hide upcoming streams sections */
+header[aria-label="Upcoming Streams"],
+h2[data-a-target="upcoming-streams-header"],
+header:has(h2[data-a-target="upcoming-streams-header"]),
+header[aria-label="Upcoming Streams"] + div,
+header[aria-label="Upcoming Streams"] ~ div[class*="Layout-sc-"] {
+    display: none !important;
+}
+
+/* Hide large category cards and separators */
+.vertical-selector-card__container--lg,
+.Layout-sc-1xcs6mc-0.show-more__hidden,
+.Layout-sc-1xcs6mc-0.kpJCgd {
+    display: none !important;
+}
+
+/* ========================================== */
+/* 6. USER-CONFIGURABLE OPTIONS              */
+/* ========================================== */
+
+html[data-cleantwitch~="limit-tags"] {
+div:has(> .tw-tag):nth-of-type(n+4) {
+    display: none !important;
+}
+}
+
+html[data-cleantwitch~="hide-gift"] {
+button[data-a-target="gift-button"] {
+display: none !important;
+}
+}
+
+html[data-cleantwitch~="hide-prime"] {
+.top-nav__prime,
+button[data-a-target="prime-offers-icon"] {
+display: none !important;
+}
+}
+
+html[data-cleantwitch~="hide-category-banner"] {
+.directory-header-new__banner-cover,
+div[data-test-selector="directory-banner-image"] {
+display: none !important;
+}
+}
+
+html[data-cleantwitch~="hide-hypetrain"] {
+div:has(> button[aria-label*="Hype Train"]),
+div[class*="hypeTrainBanner"],
+.sticky-community-highlight:has([role="region"][aria-label*="Hype Train"]),
+[role="region"][aria-label*="Hype Train"] {
+display: none !important;
+}
+}
+
+html[data-cleantwitch~="hide-about-goals"] {
+.about-section__actions:has(div[aria-label*="HYPE"]),
+.about-section__actions:has(div[aria-label*="Goal"]),
+.about-section__actions:has(div[aria-label*="Bits"]),
+.about-section__actions:has(a[href*="/article/plus-program"]) {
+display: none !important;
+}
+}

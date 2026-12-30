@@ -1,0 +1,26 @@
+[
+  {
+    "name": "limit-tags",
+    "label": "Limit Displayed Tags (Show only 3)"
+  },
+  {
+    "name": "hide-gift",
+    "label": "Hide 'Gift a Sub' Button"
+  },
+  {
+    "name": "hide-prime",
+    "label": "Hide Prime Offers Button"
+  },
+  {
+    "name": "hide-category-banner",
+    "label": "Hide Category Info Panel/Banner"
+  },
+  {
+    "name": "hide-hypetrain",
+    "label": "Hide Hype Train Banner"
+  },
+  {
+    "name": "hide-about-goals",
+    "label": "Hide About Section Goal Trackers"
+  }
+]

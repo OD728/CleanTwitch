@@ -1,5 +1,5 @@
 /* Generated from twitch_clutter_removal.css by tools/build_extension.py. Do not edit. */
-
+html:not(#cleantwitch) {
 /* ========================================== */
 /* 1. GLOBAL LAYOUT AND NAVIGATION           */
 /* ========================================== */
@@ -243,33 +243,33 @@ header[aria-label="Upcoming Streams"] ~ div[class*="Layout-sc-"] {
 /* 6. USER-CONFIGURABLE OPTIONS              */
 /* ========================================== */
 
-html[data-cleantwitch~="limit-tags"] {
+&[data-cleantwitch~="limit-tags"] {
 div:has(> .tw-tag):nth-of-type(n+4) {
     display: none !important;
 }
 }
 
-html[data-cleantwitch~="hide-gift"] {
+&[data-cleantwitch~="hide-gift"] {
 button[data-a-target="gift-button"] {
 display: none !important;
 }
 }
 
-html[data-cleantwitch~="hide-prime"] {
+&[data-cleantwitch~="hide-prime"] {
 .top-nav__prime,
 button[data-a-target="prime-offers-icon"] {
 display: none !important;
 }
 }
 
-html[data-cleantwitch~="hide-category-banner"] {
+&[data-cleantwitch~="hide-category-banner"] {
 .directory-header-new__banner-cover,
 div[data-test-selector="directory-banner-image"] {
 display: none !important;
 }
 }
 
-html[data-cleantwitch~="hide-hypetrain"] {
+&[data-cleantwitch~="hide-hypetrain"] {
 div:has(> button[aria-label*="Hype Train"]),
 div[class*="hypeTrainBanner"],
 .sticky-community-highlight:has([role="region"][aria-label*="Hype Train"]),
@@ -278,11 +278,12 @@ display: none !important;
 }
 }
 
-html[data-cleantwitch~="hide-about-goals"] {
+&[data-cleantwitch~="hide-about-goals"] {
 .about-section__actions:has(div[aria-label*="HYPE"]),
 .about-section__actions:has(div[aria-label*="Goal"]),
 .about-section__actions:has(div[aria-label*="Bits"]),
 .about-section__actions:has(a[href*="/article/plus-program"]) {
 display: none !important;
+}
 }
 }

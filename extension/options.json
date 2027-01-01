@@ -1,7 +1,7 @@
 [
   {
     "name": "limit-tags",
-    "label": "Limit Displayed Tags (Show only 3)"
+    "label": "Limit Displayed Tags (Show only 2)"
   },
   {
     "name": "hide-gift",
@@ -9,7 +9,7 @@
   },
   {
     "name": "hide-prime",
-    "label": "Hide Prime Offers Button"
+    "label": "Hide Luna Button"
   },
   {
     "name": "hide-category-banner",

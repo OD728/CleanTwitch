@@ -1,6 +1,6 @@
 /* ==UserStyle==
  @name         Twitch Clutter Removal
- @version      3.34
+ @version      3.35
  @namespace    https://github.com/OD728/CleanTwitch
  @description  A simple CSS stylesheet that removes distracting UI elements from Twitch.tv for a cleaner, more focused viewing experience. Works best with FFZ
  @author       OD728
@@ -8,10 +8,10 @@
  @supportURL   https://github.com/OD728/CleanTwitch/issues
  @license      No License
 
-@advanced dropdown limit-tags "Limit Displayed Tags (Show only 3)" {
+@advanced dropdown limit-tags "Limit Displayed Tags (Show only 2)" {
 limit-tags-off "Disabled*" <<<EOT  EOT;
 limit-tags-on  "Enabled"    <<<EOT
-div:has(> .tw-tag):nth-of-type(n+4) {
+div:nth-child(n+3 of :has(> .tw-tag)) {
     display: none !important;
 } EOT;
 }
@@ -24,7 +24,7 @@ display: none !important;
 } EOT;
 }
 
-@advanced dropdown hide-prime "Hide Prime Offers Button" {
+@advanced dropdown hide-prime "Hide Luna Button" {
 hide-prime-off "Disabled*" <<<EOT  EOT;
 hide-prime-on  "Enabled"    <<<EOT
 .top-nav__prime,
@@ -59,7 +59,9 @@ hide-about-goals-on  "Enabled"    <<<EOT
 .about-section__actions:has(div[aria-label*="HYPE"]),
 .about-section__actions:has(div[aria-label*="Goal"]),
 .about-section__actions:has(div[aria-label*="Bits"]),
-.about-section__actions:has(a[href*="/article/plus-program"]) {
+.about-section__actions:has(a[href*="/article/plus-program"]),
+.about-section__actions:has(path[d^="M12 1C5.925 1 1 5.925"][d*="v2h-2V6h2"]),
+.about-section .tw-svg:has(path[d^="M12 1C5.925 1 1 5.925"][d*="v2h-2V6h2"]) {
 display: none !important;
 } EOT;
 }

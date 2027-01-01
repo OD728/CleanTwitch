@@ -8,10 +8,10 @@
  @supportURL   https://github.com/OD728/CleanTwitch/issues
  @license      No License
 
-@advanced dropdown limit-tags "Limit Displayed Tags (Show only 3)" {
+@advanced dropdown limit-tags "Limit Displayed Tags (Show only 2)" {
 limit-tags-off "Disabled*" <<<EOT  EOT;
 limit-tags-on  "Enabled"    <<<EOT
-div:nth-child(n+4 of :has(> .tw-tag)) {
+div:nth-child(n+3 of :has(> .tw-tag)) {
     display: none !important;
 } EOT;
 }

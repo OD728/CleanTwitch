@@ -49,7 +49,7 @@ For proper metadata styling, the following FrankerFaceZ settings are required un
 ## Recent Updates
 
 ### Version 3.35 (CSS and extension)
-* **Tags**: "Limit Displayed Tags" now shows 3 tags instead of 2.
+* **Tags**: The "Limit Displayed Tags" option now says 2, which is what it shows.
 * **Luna**: The Prime Offers option is now called Luna, as on Twitch.
 * **About**: Hiding the goal trackers also hides their leftover info icon.
 

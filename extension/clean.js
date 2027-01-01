@@ -244,7 +244,7 @@ const CLEAN_CSS = [
 "/* ========================================== */",
 "",
 ":where(html[data-cleantwitch~=\"limit-tags\"]) {",
-"div:nth-child(n+4 of :has(> .tw-tag)) {",
+"div:nth-child(n+3 of :has(> .tw-tag)) {",
 "    display: none !important;",
 "}",
 "}",

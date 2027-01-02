@@ -48,6 +48,9 @@ For proper metadata styling, the following FrankerFaceZ settings are required un
 
 ## Recent Updates
 
+### Version 3.36 (CSS and extension)
+* **About**: The Plus Goal info icon is now always hidden, like the goal itself.
+
 ### Version 3.35 (CSS and extension)
 * **Tags**: The "Limit Displayed Tags" option now says 2, which is what it shows.
 * **Luna**: The Prime Offers option is now called Luna, as on Twitch.

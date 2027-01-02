@@ -15,7 +15,7 @@ src = (ROOT / "twitch_clutter_removal.css").read_text(encoding="utf-8")
 
 header, body = src.split("==/UserStyle== */", 1)
 # Raise BUILD for extension-only fixes; set it back to 0 when the CSS version goes up.
-BUILD = 1
+BUILD = 2
 version = re.search(r"@version\s+([\d.]+)", header)[1] + (f".{BUILD}" if BUILD else "")
 
 # The browser limits the CSS to twitch.tv through the manifest, so drop the wrapper.

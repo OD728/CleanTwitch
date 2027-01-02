@@ -1,6 +1,6 @@
 /* ==UserStyle==
  @name         Twitch Clutter Removal
- @version      3.35
+ @version      3.36
  @namespace    https://github.com/OD728/CleanTwitch
  @description  A simple CSS stylesheet that removes distracting UI elements from Twitch.tv for a cleaner, more focused viewing experience. Works best with FFZ
  @author       OD728
@@ -59,9 +59,7 @@ hide-about-goals-on  "Enabled"    <<<EOT
 .about-section__actions:has(div[aria-label*="HYPE"]),
 .about-section__actions:has(div[aria-label*="Goal"]),
 .about-section__actions:has(div[aria-label*="Bits"]),
-.about-section__actions:has(a[href*="/article/plus-program"]),
-.about-section__actions:has(path[d^="M12 1C5.925 1 1 5.925"][d*="v2h-2V6h2"]),
-.about-section .tw-svg:has(path[d^="M12 1C5.925 1 1 5.925"][d*="v2h-2V6h2"]) {
+.about-section__actions:has(a[href*="/article/plus-program"]) {
 display: none !important;
 } EOT;
 }
@@ -225,10 +223,11 @@ display: none !important;
         display: none !important;
     }
 
-    /* Hide Sub Goal Tracker (Streamer Goal Bar) */
+    /* Hide Sub Goal Tracker (Streamer Goal Bar) and the Plus Goal info icon */
     .Layout-sc-1xcs6mc-0.TXeai,
     .Layout-sc-1xcs6mc-0.jCVAfZ,
-    .root--M2pHY {
+    .root--M2pHY,
+    .about-section .tw-svg:has(path[d^="M12 1C5.925 1 1 5.925"][d*="v2h-2V6h2"]) {
         display: none !important;
     }
 
